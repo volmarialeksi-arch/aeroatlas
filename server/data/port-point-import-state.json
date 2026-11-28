@@ -767,11 +767,11 @@
     "lastAttempt": "2026-10-13T01:27:53.723Z"
   },
   "PMI": {
-    "status": "rate_limited",
+    "status": "server_error",
     "points": 0,
     "attempts": 8,
-    "lastAttempt": "2026-11-28T13:41:24.388Z",
-    "error": "All 8 attempts failed for PMI. Last error: https://overpass.kumi.systems/api/interpreter returned HTTP 429 (rate limited)"
+    "lastAttempt": "2026-11-28T21:18:50.895Z",
+    "error": "All 8 attempts failed for PMI. Last error: https://overpass-api.de/api/interpreter returned HTTP 406"
   },
   "MAN": {
     "status": "success",
