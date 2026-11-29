@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T10:44:04.627Z",
+  "generatedAt": "2026-11-29T10:46:52.667Z",
   "importerVersion": "2026-08-16.state-file-v1",
   "source": "OpenStreetMap / Overpass",
   "osmTag": "aeroway=parking_position",
@@ -7,9 +7,9 @@
   "totalAirports": 254,
   "successful": 230,
   "noOsmData": 11,
-  "rateLimited": 12,
-  "networkFailures": 1,
-  "timeout": 1,
+  "rateLimited": 11,
+  "networkFailures": 2,
+  "timeout": 2,
   "networkError": 0,
   "serverError": 0,
   "remaining": 13,
@@ -612,10 +612,10 @@
       "lastAttempt": "2026-10-01T07:52:29.688Z"
     },
     "CJC": {
-      "status": "rate_limited",
+      "status": "timeout",
       "points": 0,
       "attempts": 8,
-      "lastAttempt": "2026-11-29T08:47:34.521Z"
+      "lastAttempt": "2026-11-29T10:44:06.265Z"
     },
     "PMC": {
       "status": "success",
