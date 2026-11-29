@@ -1242,7 +1242,7 @@
     "status": "rate_limited",
     "points": 0,
     "attempts": 8,
-    "lastAttempt": "2026-11-28T21:27:27.438Z",
+    "lastAttempt": "2026-11-29T02:18:22.717Z",
     "error": "All 8 attempts failed for HND. Last error: https://overpass.kumi.systems/api/interpreter returned HTTP 429 (rate limited)"
   },
   "ICN": {
