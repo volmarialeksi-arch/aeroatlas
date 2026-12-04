@@ -596,11 +596,10 @@
     "lastAttempt": "2026-10-01T07:52:29.688Z"
   },
   "CJC": {
-    "status": "rate_limited",
+    "status": "no_osm_data",
     "points": 0,
-    "attempts": 8,
-    "lastAttempt": "2026-12-03T01:07:31.219Z",
-    "error": "All 8 attempts failed for CJC. Last error: https://overpass.kumi.systems/api/interpreter returned HTTP 429 (rate limited)"
+    "attempts": 3,
+    "lastAttempt": "2026-12-04T01:41:02.155Z"
   },
   "PMC": {
     "status": "success",
