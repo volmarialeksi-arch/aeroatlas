@@ -1018,11 +1018,11 @@
     "lastAttempt": "2026-09-04T01:37:41.737Z"
   },
   "ACC": {
-    "status": "rate_limited",
+    "status": "network_error",
     "points": 0,
     "attempts": 8,
-    "lastAttempt": "2026-12-06T17:38:53.165Z",
-    "error": "All 8 attempts failed for ACC. Last error: https://overpass.kumi.systems/api/interpreter returned HTTP 429 (rate limited)"
+    "lastAttempt": "2026-12-06T21:05:59.288Z",
+    "error": "All 8 attempts failed for ACC. Last error: https://overpass.kumi.systems/api/interpreter: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   },
   "AGA": {
     "status": "success",
