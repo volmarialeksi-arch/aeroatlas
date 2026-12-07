@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T04:34:08.142Z",
+  "generatedAt": "2026-12-07T04:36:12.035Z",
   "importerVersion": "2026-08-16.state-file-v1",
   "source": "OpenStreetMap / Overpass",
   "osmTag": "aeroway=parking_position",
@@ -783,7 +783,7 @@
       "status": "rate_limited",
       "points": 0,
       "attempts": 8,
-      "lastAttempt": "2026-12-06T23:50:13.147Z"
+      "lastAttempt": "2026-12-07T04:34:10.049Z"
     },
     "MAN": {
       "status": "success",
