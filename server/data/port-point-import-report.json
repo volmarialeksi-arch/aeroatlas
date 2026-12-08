@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-08T16:43:19.040Z",
+  "generatedAt": "2026-12-08T16:43:21.407Z",
   "importerVersion": "2026-08-16.state-file-v1",
   "source": "OpenStreetMap / Overpass",
   "osmTag": "aeroway=parking_position",
   "searchRadiusMeters": 8000,
   "totalAirports": 254,
   "successful": 234,
-  "noOsmData": 16,
-  "rateLimited": 4,
+  "noOsmData": 17,
+  "rateLimited": 3,
   "networkFailures": 0,
   "timeout": 0,
   "networkError": 0,
   "serverError": 0,
-  "remaining": 4,
+  "remaining": 3,
   "totalImportedPoints": 45250,
   "totalPointsOnFile": 45250,
   "complete": false,
@@ -714,10 +714,10 @@
       "lastAttempt": "2026-09-02T14:15:46.209Z"
     },
     "REK": {
-      "status": "rate_limited",
+      "status": "no_osm_data",
       "points": 0,
-      "attempts": 8,
-      "lastAttempt": "2026-12-08T12:02:05.858Z"
+      "attempts": 1,
+      "lastAttempt": "2026-12-08T16:43:20.696Z"
     },
     "DME": {
       "status": "success",

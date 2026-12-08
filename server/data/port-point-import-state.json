@@ -696,11 +696,10 @@
     "lastAttempt": "2026-09-02T14:15:46.209Z"
   },
   "REK": {
-    "status": "rate_limited",
+    "status": "no_osm_data",
     "points": 0,
-    "attempts": 8,
-    "lastAttempt": "2026-12-08T12:02:05.858Z",
-    "error": "All 8 attempts failed for REK. Last error: https://overpass.kumi.systems/api/interpreter returned HTTP 429 (rate limited)"
+    "attempts": 1,
+    "lastAttempt": "2026-12-08T16:43:20.696Z"
   },
   "DME": {
     "status": "success",
