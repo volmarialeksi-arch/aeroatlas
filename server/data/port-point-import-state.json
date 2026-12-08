@@ -1260,11 +1260,10 @@
     "lastAttempt": "2026-10-18T09:24:01.014Z"
   },
   "SZX": {
-    "status": "rate_limited",
+    "status": "no_osm_data",
     "points": 0,
-    "attempts": 8,
-    "lastAttempt": "2026-12-08T11:54:16.603Z",
-    "error": "All 8 attempts failed for SZX. Last error: https://overpass.private.coffee/api/interpreter returned HTTP 429 (rate limited)"
+    "attempts": 1,
+    "lastAttempt": "2026-12-08T16:43:10.632Z"
   },
   "TFU": {
     "status": "success",
