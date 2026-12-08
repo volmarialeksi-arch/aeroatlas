@@ -222,11 +222,10 @@
     "lastAttempt": "2026-09-11T23:16:09.560Z"
   },
   "CLE": {
-    "status": "rate_limited",
+    "status": "no_osm_data",
     "points": 0,
-    "attempts": 8,
-    "lastAttempt": "2026-12-08T11:57:58.198Z",
-    "error": "All 8 attempts failed for CLE. Last error: https://overpass.kumi.systems/api/interpreter returned HTTP 429 (rate limited)"
+    "attempts": 1,
+    "lastAttempt": "2026-12-08T16:43:15.768Z"
   },
   "CMH": {
     "status": "success",
