@@ -1014,11 +1014,10 @@
     "lastAttempt": "2026-09-04T01:37:41.737Z"
   },
   "ACC": {
-    "status": "rate_limited",
+    "status": "no_osm_data",
     "points": 0,
-    "attempts": 8,
-    "lastAttempt": "2026-12-08T12:06:13.325Z",
-    "error": "All 8 attempts failed for ACC. Last error: https://overpass.kumi.systems/api/interpreter returned HTTP 429 (rate limited)"
+    "attempts": 1,
+    "lastAttempt": "2026-12-08T16:43:25.497Z"
   },
   "AGA": {
     "status": "success",
